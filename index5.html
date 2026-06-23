@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>MOBIO</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+      (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+    </script>
+</head>
+<body>
+<header>
+    <div>
+      <a href="index.html" class="header">
+  <img src="Iconca MOBIO.png" alt="Логотип" width="90" height="90">
+  <p>MOBIO</p>
+  </a>
+</div>
+    <a href="index1.html" class="nav_menu">Что важно в смартфоне</a>
+    <a href="index2.html" class="nav_menu">Для чего мне смартфон</a>
+</header>
+<main>
+  <div class="card3">
+    <h1>Регистрация</h1>
+<form action="/submit" method="post">
+    <p><input type="tel" name="phone" pattern="[0-9]{10}" placeholder="Номер телефона"><br>
+
+    <input type="email" name="email" placeholder="Адрес"><br>
+
+    <input type="password" name="password" placeholder="Пароль"><br>
+
+    <input type="submit" value="Создать"><br>
+
+    <a href="index6.html">Уже зарегистрированы? Входите</a><br>
+    <img src="Iconka Yandexa.png" width="92" height="92">
+    <a href="https://passport.yandex.ru"><figcaption>Войти через Яндекс</figcaption></a>
+
+    <img src="Iconca Google.png" width="92" height="92">
+    <a href="https://accounts.google.com"><figcaption>Войти через Google</figcaption></a>
+</form>
+</div>
+</main>
+<footer>
+  <div>
+  <a href="index.html" class="footer">
+    <img src="Iconca MOBIO.png" alt="Логотип" width="90" height="90">
+    <p>MOBIO</p>
+    </a>
+    </div>
+    <a href="index3.html" class="nav_menu">Об авторе</a>
+    <a href="index4.html" class="nav_menu">Часто задаваемые вопросы</a>
+    <h4 class="h4">© Усов М.В., 2026</h4>
+</footer>
+<script src="scripts.js"></script>
+</body>
+</html>

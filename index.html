@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>MOBIO</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+      (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+    </script>
+</head>
+<body>
+<header>
+    <div>
+      <a href="index.html" class="header">
+  <img src="Iconca MOBIO.png" alt="Логотип" width="90" height="90">
+  <p>MOBIO</p>
+  </a>
+</div>
+    <a href="index1.html" class="nav_menu">Что важно в смартфоне</a>
+    <a href="index2.html" class="nav_menu">Для чего мне смартфон</a>
+</header>
+<main>
+    <img src="fon dlya glavnoy stranici.jpg" width="2700" height="1024">
+    <div class="centered">
+    <h1>Выбор смартфона</h1>
+    </div>
+    <div class="main">
+    <h1>Как выбрать смартфон — понятный помощник</h1>
+    <p>Вы никогда не пользовались смартфоном или только<br> присматриваете первый? Не пугайтесь. Здесь всё объясняется<br> без сложных слов. Вы узнаете:<br></p>
+    <ul>
+      <li>что главное в смартфоне</li>
+      <li>как не переплатить</li>
+      <li>какой телефон подойдёт именно вам</li>
+    </ul>
+    <h4>Сайт работает без интернета — просто откройте страницу в браузере.</h4>
+    <a href="index1.html" class="button-class">Начать знакомство</a>
+    </div>
+</main>
+<footer>
+  <div>
+  <a href="index.html" class="footer">
+    <img src="Iconca MOBIO.png" alt="Логотип" width="90" height="90">
+    <p>MOBIO</p>
+    </a>
+    </div>
+    <a href="index3.html" class="nav_menu">Об авторе</a>
+    <a href="index4.html" class="nav_menu">Часто задаваемые вопросы</a>
+    <h4 class="h4">© Усов М.В., 2026</h4>
+</footer>
+<script src="scripts.js"></script>
+</body>
+</html>
